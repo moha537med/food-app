@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+html {
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+body {
+  background-color: rgb(244, 242, 238);
+  font-family:  cursive;
+}
+
+.bg-primary {
+    --tw-bg-opacity: 1;
+    background-color: rgb(242 151 36 / var(--tw-bg-opacity, 1));
+}
+
+.bg-secondary {
+    --tw-bg-opacity: 1;
+    background-color: rgb(33 186 117 / var(--tw-bg-opacity, 1));
+}
+
+.from-primary {
+    --tw-gradient-from: #F29724 var(--tw-gradient-from-position);
+
+}
+
+h1 {
+      font-family: Pacifico, cursive;
+
+}
